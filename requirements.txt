@@ -1,0 +1,9 @@
+numpy
+torch
+gymnasium
+pettingzoo
+streamlit
+matplotlib
+pandas
+scipy
+

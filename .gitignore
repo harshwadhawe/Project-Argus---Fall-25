@@ -1,0 +1,68 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+testenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Experiments and models
+experiments/logs/
+experiments/results/
+experiments/models/
+models/
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Training results and plots
+results/
+*_training_results.png
+*_results.png
+*.csv
+
+# Claude Code context file
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+.DS_Store?
+
+# LaTeX
+paper/main.aux
+paper/main.out
+paper/main.log
+paper/main.synctex.gz
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.fdb_latexmk
+paper/*.fls
+
+# PDFs (optional - uncomment if you don't want to track PDFs)
+# paper/*.pdf
